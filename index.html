@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OmniDex — Privacy Policy</title>
+  <meta name="description" content="OmniDex privacy policy. Local-first fish identification with privacy-first location handling." />
+  <style>
+    :root {
+      --ink: #2a1d10;
+      --parchment: #f4e7c8;
+      --parchment-2: #ead9b0;
+      --brass: #8a6a2b;
+      --brass-2: #b48a3e;
+      --rule: #c9b07a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      color: var(--ink);
+      background:
+        radial-gradient(ellipse at 20% 10%, rgba(180,138,62,0.10), transparent 60%),
+        radial-gradient(ellipse at 80% 90%, rgba(138,106,43,0.10), transparent 55%),
+        var(--parchment);
+      line-height: 1.65;
+    }
+    .paper {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 56px 64px 64px;
+      background:
+        repeating-linear-gradient(0deg, rgba(138,106,43,0.04) 0 2px, transparent 2px 5px),
+        var(--parchment-2);
+      border: 1px solid var(--rule);
+      box-shadow:
+        0 1px 0 rgba(255,255,255,0.5) inset,
+        0 18px 40px -18px rgba(42,29,16,0.35);
+      position: relative;
+    }
+    .paper::before, .paper::after {
+      content: "";
+      position: absolute;
+      width: 22px; height: 22px;
+      border: 1px solid var(--brass);
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #d6b66b, #8a6a2b 70%, #5b3f15);
+      box-shadow: 0 0 0 2px var(--parchment-2) inset, 0 1px 0 rgba(0,0,0,0.15);
+    }
+    .paper::before { top: 18px; left: 18px; }
+    .paper::after  { top: 18px; right: 18px; }
+    header { text-align: center; margin: 8px 0 28px; }
+    h1 {
+      font-size: 30px; letter-spacing: 0.5px; margin: 0 0 6px;
+      color: var(--brass);
+      text-shadow: 0 1px 0 rgba(255,255,255,0.4);
+    }
+    .sub { color: #6c5326; font-style: italic; font-size: 14px; }
+    h2 {
+      font-size: 18px; color: var(--brass);
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 4px; margin: 28px 0 10px;
+    }
+    h3 { font-size: 15px; margin: 18px 0 6px; color: #5b3f15; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 22px; }
+    .meta {
+      display: flex; justify-content: space-between; flex-wrap: wrap;
+      font-size: 13px; color: #6c5326; margin-bottom: 12px;
+      border-top: 1px dashed var(--rule); border-bottom: 1px dashed var(--rule);
+      padding: 8px 0;
+    }
+    .stamp {
+      display: inline-block; padding: 2px 8px; border: 1px solid var(--brass);
+      color: var(--brass); border-radius: 4px; font-size: 12px; letter-spacing: 1px;
+      background: rgba(244,231,200,0.6);
+    }
+    footer {
+      margin-top: 40px; padding-top: 14px; border-top: 1px solid var(--rule);
+      font-size: 12px; color: #6c5326; text-align: center;
+    }
+    a { color: var(--brass); }
+    @media (max-width: 640px) {
+      .paper { margin: 16px; padding: 32px 22px 40px; }
+      h1 { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="paper">
+    <header>
+      <h1>OmniDex Privacy Policy</h1>
+      <div class="sub">Naturalist's Field Guide · Local-first · Privacy-respecting</div>
+    </header>
+
+    <div class="meta">
+      <span>Effective: <strong>June 17, 2026</strong></span>
+      <span>Version: <strong>1.0</strong></span>
+      <span class="stamp">Last reviewed by maintainer</span>
+    </div>
+
+    <p>OmniDex ("we", "our", "the App") is a naturalist field-guide app. This policy
+    explains what data the App collects, why, how it is stored, and the choices
+    you have. The App is <strong>local-first</strong>: by default your captures,
+    location, and analytics stay on your device. Cloud sync is opt-in.</p>
+
+    <h2>1. Data We Collect</h2>
+    <h3>1.1 Account &amp; Profile</h3>
+    <ul>
+      <li>Display handle, profile title, and home region (stored locally in MVP).</li>
+      <li>If you later sign in to a cloud account: email and authentication token.</li>
+    </ul>
+    <h3>1.2 Capture Media &amp; Sensor Evidence</h3>
+    <ul>
+      <li>Photos you submit for AI identification (stored locally on your device).</li>
+      <li>Capture timestamp, approximate location, camera metadata, motion/depth
+        confidence, and anti-fraud signals (computed on-device).</li>
+    </ul>
+    <h3>1.3 Collection, Achievements &amp; Sharing</h3>
+    <ul>
+      <li>Catalog progress, species templates, rarity tier, valuation estimate,
+        achievements, and leaderboard score (stored locally).</li>
+      <li>Share events: poster creation, QR payloads, and deep-link routing
+        metadata. Payloads contain only what you choose to publish.</li>
+    </ul>
+    <h3>1.4 Purchases</h3>
+    <ul>
+      <li>Subscription status and entitlement are validated with Apple's
+        StoreKit and, if configured, RevenueCat. We receive a transaction
+        receipt; we do not collect your full payment-card details — those are
+        handled by Apple.</li>
+    </ul>
+    <h3>1.5 Analytics</h3>
+    <ul>
+      <li>On-device KPI events: session starts, D1 retention, capture_created,
+        catalog_lit, share_created, paywall_shown, and dex completion
+        percentage. These are computed locally and do not leave your device
+        unless you enable a future cloud-aggregation opt-in.</li>
+    </ul>
+
+    <h2>2. Why We Use It</h2>
+    <ul>
+      <li>Identify real-world collectibles with AI-assisted recognition.</li>
+      <li>Verify real-time capture and reduce gallery/screenshot fraud.</li>
+      <li>Build private collection history, approximate geographic footprints,
+        achievements, and rankings.</li>
+      <li>Generate traceable educational share posters and encyclopedia links.</li>
+      <li>Provide and bill optional Pro subscriptions.</li>
+      <li>Measure retention, share rate, and catalog completion.</li>
+    </ul>
+
+    <h2>3. Location Handling (Privacy-First)</h2>
+    <p>Location is requested only when you capture or publish a record. Raw
+    coordinates are used solely for on-device city-level reverse geocoding and
+    are <strong>never</strong> included in shared payloads or public surfaces —
+    those default to a city/region label. You may opt in to sharing a more
+    precise place via the privacy setting (off by default). Raw coordinates
+    are stripped before any share, sync, or analytics event leaves the device.</p>
+
+    <h2>4. AI Vision Processing</h2>
+    <p>To identify a specimen we send the photo (and minimal context) to a
+    configured vision provider. The default is a self-hosted MiMo endpoint;
+    the fallback is Google Gemini. Photos are processed to return a
+    recognition result and are not retained by us beyond the recognition
+    call. Provider data handling is governed by the provider's own privacy
+    policy (MiMo / Google).</p>
+
+    <h2>5. Children</h2>
+    <p>The App is rated 4+. It does not knowingly collect personal data from
+    children under 13. If you believe a child has provided personal data,
+    contact us and we will delete it.</p>
+
+    <h2>6. Tracking &amp; Advertising</h2>
+    <p>OmniDex does not track you across other companies' apps or websites,
+    and does not use a third-party advertising or attribution SDK. We do not
+    show an App Tracking Transparency prompt. If we ever add such an SDK, we
+    will update this policy and request consent first.</p>
+
+    <h2>7. Third-Party Services</h2>
+    <ul>
+      <li><strong>Apple StoreKit / RevenueCat</strong> — subscription billing and receipt validation.</li>
+      <li><strong>MiMo</strong> (default) / <strong>Google Gemini</strong> (fallback) — AI image recognition.</li>
+      <li><strong>Apple MapKit / iOS reverse geocoding</strong> — on-device city-level reverse geocode.</li>
+      <li><strong>Supabase</strong> (Phase 2, opt-in) — cloud sync, leaderboard, and social feed.</li>
+    </ul>
+    <p>Each provider processes only the minimum data needed for the feature
+    you use. See their privacy policies for retention and security details.</p>
+
+    <h2>8. Data Retention</h2>
+    <p>Local data remains on your device until you delete it via the App's
+    "Delete Account" / "Delete Capture" controls. Cloud-synced data (Phase 2)
+    is retained while your account is active; closing your account triggers a
+    server-side deletion within 30 days, except where retention is required
+    by law (e.g. tax records for paid subscriptions).</p>
+
+    <h2>9. Your Controls</h2>
+    <ul>
+      <li>Delete account and associated capture records.</li>
+      <li>Delete individual captures and share events.</li>
+      <li>Hide exact location by default.</li>
+      <li>Export personal collection history (planned Phase 2).</li>
+      <li>Report public content and block users (when community feed is enabled).</li>
+      <li>Restore or cancel subscriptions via Apple's standard subscription settings.</li>
+    </ul>
+
+    <h2>10. Security</h2>
+    <p>Data in transit is encrypted via HTTPS/TLS. Local storage uses the
+    platform's application sandbox. Cloud data (Phase 2) is protected by
+    Supabase Row Level Security; only the row owner can read or write their
+    own records.</p>
+
+    <h2>11. International Transfers</h2>
+    <p>Cloud providers (Supabase, RevenueCat) may process data in regions
+    outside your home country. We rely on standard contractual clauses and
+    provider certifications for any such transfer.</p>
+
+    <h2>12. Changes to This Policy</h2>
+    <p>We will post material changes in the App and bump the version number
+    above. Continued use after the effective date constitutes acceptance.</p>
+
+    <h2>13. Contact</h2>
+    <p>Privacy questions, data requests, or complaints:<br />
+    <strong>Email:</strong> <a href="mailto:privacy@omnidex.app">privacy@omnidex.app</a><br />
+    <strong>Entity:</strong> OmniDex (个体/工作室, to be filled by legal entity registration)<br />
+    <strong>Response window:</strong> within 30 days.</p>
+
+    <h2>14. Legal Bases (EEA / UK)</h2>
+    <p>Where applicable, we rely on:</p>
+    <ul>
+      <li><strong>Contract</strong> — to provide the App and Pro features you request.</li>
+      <li><strong>Consent</strong> — for optional cloud sync, exact-location sharing, and any future SDK requiring ATT.</li>
+      <li><strong>Legitimate interest</strong> — to prevent fraud and abuse.</li>
+    </ul>
+
+    <footer>
+      © 2026 OmniDex · This document is provided as a self-serve privacy
+      notice. It does not constitute legal advice. Consult counsel before
+      public launch if your jurisdiction requires additional disclosures.
+    </footer>
+  </main>
+</body>
+</html>
