@@ -28,7 +28,7 @@ from the public homepage repository (commit `295a3e4`, HTTP `200` verified).
 | `species/index.html` | Indexable hub for the shipped fishing catalog |
 | `species/*.html` | Generated species pages with ID keys, habitat, comparison cues, and conservation reminders |
 | `species.css` | Shared stylesheet for the generated species guide |
-| `sitemap.xml` | Sitemap for the species hub and generated pages |
+| `sitemap.xml` | Root sitemap for the species hub and generated pages (the hub also keeps `species/sitemap.xml`) |
 | `apple-app-site-association` | Source copy of the root-domain Universal Link association file |
 | `CNAME` (optional) | Custom domain, e.g. `legal.omnidex.app` |
 
@@ -54,7 +54,8 @@ tap-through are still required before marking Universal Links complete.
 Run `npm run generate:species-pages` from the OmniDex repository after changing
 `src/data.ts`, then run `npm run verify:species-pages`. Copy the generated
 `docs/privacy-site/species/`, `docs/privacy-site/species.css`, and
-`docs/privacy-site/sitemap.xml` into the public `omnidex-legal` Pages repository.
+`docs/privacy-site/sitemap.xml` and `docs/privacy-site/species/` into the public
+`omnidex-legal` Pages repository.
 The generated pages are catalog notes only: they do not contain user captures,
 locations, raw coordinates, or claims of regulatory advice.
 
