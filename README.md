@@ -9,30 +9,35 @@ Pages recommended) and linked from:
 - The App's "Settings → Privacy" screen
 - The paywall auto-renew disclosure (App Review guideline 3.1.2)
 
+**Live status:** this repository is published as a GitHub Pages site at
+`https://claytonpetrosian.github.io/omnidex-legal/`. The privacy policy,
+terms, and privacy-safe shared-catch page are served from this repository.
+Keep App Store Connect URLs synchronized with the live pages after any legal
+document change.
+
 ## Files
 
 | File | Purpose |
 |------|---------|
 | `index.html` | Privacy policy (v1.0) |
 | `terms.html` | Terms of service (v1.0) |
+| `share.html` | Privacy-safe public catch snapshot fallback for poster QR codes |
 | `CNAME` (optional) | Custom domain, e.g. `legal.omnidex.app` |
 
 ## Hosting — GitHub Pages (recommended, free)
 
-1. **Create a public repo** `omnidex-legal` (or use a `gh-pages` branch of
-   this repo if you'd rather keep it under the same GitHub account).
-2. Copy this folder's contents to the repo root (or `docs/` for project
-   pages).
+1. Keep the repository public so GitHub Pages is available on the free plan.
+2. Keep this folder's contents at the repository root.
 3. Settings → Pages → Build from `main` / root.
-4. Live URL: `https://<org>.github.io/omnidex-legal/`
+4. Live URL: `https://claytonpetrosian.github.io/omnidex-legal/`
 5. **Custom domain (optional):** add a `CNAME` file with `legal.omnidex.app`
    and a DNS CNAME record pointing to `<org>.github.io`.
 
 ## URL forms to paste into App Store Connect
 
 ```
-Privacy Policy URL:  https://<org>.github.io/omnidex-legal/
-Terms of Use URL:    https://<org>.github.io/omnidex-legal/terms.html
+Privacy Policy URL:  https://claytonpetrosian.github.io/omnidex-legal/
+Terms of Use URL:    https://claytonpetrosian.github.io/omnidex-legal/terms.html
 ```
 
 ## Before publishing — checklist

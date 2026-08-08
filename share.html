@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OmniDex · Shared catch</title>
+    <style>
+      :root { color-scheme: light; --ink: #27231d; --muted: #70685c; --paper: #f3ead9; --brass: #9b6c21; --line: #bca987; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #d7c9ae; color: var(--ink); font-family: Georgia, serif; }
+      main { width: min(92vw, 520px); padding: 28px; background: var(--paper); border: 3px double var(--ink); box-shadow: 0 12px 36px rgba(39,35,29,.2); }
+      .eyebrow { margin: 0 0 8px; color: var(--brass); font: 700 11px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; }
+      h1 { margin: 0; font-size: clamp(2rem, 8vw, 3rem); line-height: 1.05; }
+      .body { color: var(--muted); font-style: italic; line-height: 1.55; }
+      dl { margin: 24px 0; padding-top: 16px; border-top: 1px solid var(--line); }
+      dt { margin-top: 12px; color: var(--muted); font: 700 10px/1.3 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .12em; text-transform: uppercase; }
+      dd { margin: 3px 0 0; font-size: 1.15rem; }
+      .notice { padding: 12px 14px; border-left: 3px solid var(--brass); background: rgba(155,108,33,.1); color: var(--muted); line-height: 1.5; }
+      a { color: var(--brass); }
+      .missing { text-align: center; }
+    </style>
+  </head>
+  <body>
+    <main id="card" aria-live="polite"></main>
+    <script>
+      (function () {
+        const card = document.getElementById('card');
+        const params = new URLSearchParams(window.location.search);
+        const text = (key, fallback) => {
+          const value = params.get(key);
+          return value && value.trim() ? value.trim() : fallback;
+        };
+        const captureId = text('captureId', '');
+        const title = text('title', 'Shared catch');
+        if (!captureId || !params.get('species')) {
+          card.className = 'missing';
+          card.innerHTML = '<p class="eyebrow">OMNIDEX · SHARED CATCH</p><h1>Share unavailable</h1><p class="body">This link is missing its privacy-safe catch snapshot. Ask the angler to create a new share.</p><p><a href="https://apps.apple.com/us/app/omnidex-fishing-field-guide/id6780821102">Get OmniDex on the App Store</a></p><p><a href="./">Read the OmniDex privacy policy</a></p>';
+          return;
+        }
+        const rarity = text('rarity', 'Common');
+        const length = text('length', '—');
+        const place = text('place', 'Undisclosed area');
+        card.innerHTML = '<p class="eyebrow">OMNIDEX · SHARED SNAPSHOT</p>' +
+          '<h1></h1><p class="body">A privacy-safe catch snapshot explicitly shared by the angler. This page does not read a device journal or expose raw coordinates.</p>' +
+          '<dl><dt>Species record</dt><dd id="species"></dd><dt>Length</dt><dd id="length"></dd><dt>Rarity</dt><dd id="rarity"></dd><dt>Area</dt><dd id="place"></dd></dl>' +
+          '<p class="notice">Location is shown only at the city/area level. OmniDex never puts raw latitude or longitude in a public share.</p>' +
+          '<p><a href="https://apps.apple.com/us/app/omnidex-fishing-field-guide/id6780821102">Open OmniDex on the App Store</a></p>' +
+          '<p><a href="./">Privacy policy</a> · <a href="./terms.html">Terms of use</a></p>';
+        card.querySelector('h1').textContent = title;
+        card.querySelector('#species').textContent = params.get('species');
+        card.querySelector('#length').textContent = length + ' cm';
+        card.querySelector('#rarity').textContent = rarity;
+        card.querySelector('#place').textContent = place;
+      }());
+    </script>
+  </body>
+</html>

@@ -151,11 +151,11 @@
 
     <h2>3. Location Handling (Privacy-First)</h2>
     <p>Location is requested only when you capture or publish a record. Raw
-    coordinates are used solely for on-device city-level reverse geocoding and
-    are <strong>never</strong> included in shared payloads or public surfaces —
-    those default to a city/region label. You may opt in to sharing a more
-    precise place via the privacy setting (off by default). Raw coordinates
-    are stripped before any share, sync, or analytics event leaves the device.</p>
+    coordinates are used solely for on-device city-level reverse geocoding,
+    then stripped before the capture record is stored. Stored location data is
+    limited to a city/region label and coarse geohash. Shared payloads and
+    public surfaces default to the city/region label. You may opt in to
+    sharing a more precise place name via the privacy setting (off by default).</p>
 
     <h2>4. AI Vision Processing</h2>
     <p>To identify a specimen we send the photo (and minimal context) to a
