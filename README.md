@@ -12,7 +12,9 @@ Pages recommended) and linked from:
 **Live status (2026-08-08):** this folder is deployed to the public GitHub Pages
 site `https://claytonpetrosian.github.io/omnidex-legal/`. The privacy policy,
 terms, and `share.html` snapshot page are reachable; keep ASC metadata synced
-with these URLs after future legal changes.
+with these URLs after future legal changes. The root-domain AASA file is
+published separately at `https://claytonpetrosian.github.io/.well-known/apple-app-site-association`
+from the public homepage repository (commit `295a3e4`, HTTP `200` verified).
 
 ## Files
 
@@ -23,6 +25,11 @@ with these URLs after future legal changes.
 | `share.html` | Privacy-safe public catch snapshot fallback for poster QR codes |
 | `marketing.html` | Public product/marketing page with App Store CTA |
 | `support.html` | Support and FAQ page for App Store Connect and users |
+| `species/index.html` | Indexable hub for the shipped fishing catalog |
+| `species/*.html` | Generated species pages with ID keys, habitat, comparison cues, and conservation reminders |
+| `species.css` | Shared stylesheet for the generated species guide |
+| `sitemap.xml` | Sitemap for the species hub and generated pages |
+| `apple-app-site-association` | Source copy of the root-domain Universal Link association file |
 | `CNAME` (optional) | Custom domain, e.g. `legal.omnidex.app` |
 
 ## Hosting — GitHub Pages (recommended, free)
@@ -32,6 +39,24 @@ with these URLs after future legal changes.
 3. Live URL: `https://claytonpetrosian.github.io/omnidex-legal/`
 5. **Custom domain (optional):** add a `CNAME` file with `legal.omnidex.app`
    and a DNS CNAME record pointing to `<org>.github.io`.
+
+### Universal Links
+
+The legal Pages project is a sub-path, so it cannot serve the root
+`/.well-known/apple-app-site-association` endpoint required by iOS. The app
+therefore associates `applinks:claytonpetrosian.github.io`, while the matching
+root AASA file is maintained in the public `ClaytonPetrosian/claytonpetrosian.github.io`
+repository. A new signed build containing that entitlement and a clean-device
+tap-through are still required before marking Universal Links complete.
+
+### Species guide publishing
+
+Run `npm run generate:species-pages` from the OmniDex repository after changing
+`src/data.ts`, then run `npm run verify:species-pages`. Copy the generated
+`docs/privacy-site/species/`, `docs/privacy-site/species.css`, and
+`docs/privacy-site/sitemap.xml` into the public `omnidex-legal` Pages repository.
+The generated pages are catalog notes only: they do not contain user captures,
+locations, raw coordinates, or claims of regulatory advice.
 
 ## URL forms to paste into App Store Connect
 
