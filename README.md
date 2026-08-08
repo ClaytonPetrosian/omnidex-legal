@@ -9,11 +9,10 @@ Pages recommended) and linked from:
 - The App's "Settings → Privacy" screen
 - The paywall auto-renew disclosure (App Review guideline 3.1.2)
 
-**Live status:** this repository is published as a GitHub Pages site at
-`https://claytonpetrosian.github.io/omnidex-legal/`. The privacy policy,
-terms, and privacy-safe shared-catch page are served from this repository.
-Keep App Store Connect URLs synchronized with the live pages after any legal
-document change.
+**Live status (2026-08-08):** this folder is deployed to the public GitHub Pages
+site `https://claytonpetrosian.github.io/omnidex-legal/`. The privacy policy,
+terms, and `share.html` snapshot page are reachable; keep ASC metadata synced
+with these URLs after future legal changes.
 
 ## Files
 
@@ -22,14 +21,15 @@ document change.
 | `index.html` | Privacy policy (v1.0) |
 | `terms.html` | Terms of service (v1.0) |
 | `share.html` | Privacy-safe public catch snapshot fallback for poster QR codes |
+| `marketing.html` | Public product/marketing page with App Store CTA |
+| `support.html` | Support and FAQ page for App Store Connect and users |
 | `CNAME` (optional) | Custom domain, e.g. `legal.omnidex.app` |
 
 ## Hosting — GitHub Pages (recommended, free)
 
-1. Keep the repository public so GitHub Pages is available on the free plan.
-2. Keep this folder's contents at the repository root.
-3. Settings → Pages → Build from `main` / root.
-4. Live URL: `https://claytonpetrosian.github.io/omnidex-legal/`
+1. Keep the public `omnidex-legal` repository and its root files in sync.
+2. Settings → Pages → Build from `main` / root.
+3. Live URL: `https://claytonpetrosian.github.io/omnidex-legal/`
 5. **Custom domain (optional):** add a `CNAME` file with `legal.omnidex.app`
    and a DNS CNAME record pointing to `<org>.github.io`.
 

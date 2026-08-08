@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OmniDex · Private fish ID and catch journal</title>
+    <meta name="description" content="Identify fish, estimate length, and keep a private city-level catch journal with OmniDex." />
+    <style>
+      :root { --ink:#2a2117; --paper:#f4e8cc; --paper2:#e6d2a7; --brass:#8c6726; --accent:#b85e32; --line:#bfa06a; }
+      * { box-sizing:border-box; }
+      body { margin:0; color:var(--ink); background:radial-gradient(circle at 15% 10%,#fff8e9,transparent 42%),var(--paper); font-family:Georgia,"Times New Roman",serif; line-height:1.6; }
+      main { width:min(960px,92vw); margin:36px auto; }
+      .paper { padding:clamp(28px,6vw,72px); background:rgba(255,250,235,.62); border:1px solid var(--line); box-shadow:0 18px 50px rgba(65,45,19,.16); }
+      header { text-align:center; max-width:720px; margin:0 auto 54px; }
+      .eyebrow { color:var(--brass); font:700 12px/1.2 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.18em; text-transform:uppercase; }
+      h1 { margin:12px 0; font-size:clamp(2.5rem,7vw,5rem); line-height:1; }
+      .lead { color:#625342; font-size:clamp(1.1rem,2vw,1.45rem); font-style:italic; }
+      .cta { display:inline-block; margin-top:20px; padding:12px 20px; color:#fff8ed; background:var(--accent); border-radius:5px; text-decoration:none; font-weight:700; }
+      h2 { margin:44px 0 14px; color:var(--brass); font-size:1.7rem; border-bottom:1px solid var(--line); padding-bottom:6px; }
+      .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:16px; }
+      .card { padding:18px; background:rgba(230,210,167,.42); border:1px solid rgba(140,103,38,.45); }
+      .card h3 { margin:0 0 6px; font-size:1.15rem; }
+      .card p { margin:0; color:#625342; }
+      .privacy { padding:18px; border-left:4px solid var(--accent); background:rgba(184,94,50,.08); }
+      footer { margin-top:42px; color:#6d5a43; font-size:.9rem; text-align:center; }
+      footer a { color:var(--brass); }
+      @media (max-width:640px) { main { margin:16px auto; } header { margin-bottom:34px; } }
+    </style>
+  </head>
+  <body>
+    <main class="paper">
+      <header>
+        <div class="eyebrow">OmniDex · Fishing Field Guide</div>
+        <h1>Keep the catch.<br />Keep the spot.</h1>
+        <p class="lead">Identify fish, estimate length, and build a field journal that protects the places you fish.</p>
+        <a class="cta" href="https://apps.apple.com/us/app/omnidex-fishing-field-guide/id6780821102">Get OmniDex on the App Store</a>
+      </header>
+
+      <h2>Made for the moment you land one</h2>
+      <div class="grid">
+        <article class="card"><h3>Live fish ID</h3><p>Point the camera at a real catch and review a focused freshwater and saltwater species result.</p></article>
+        <article class="card"><h3>Length in the log</h3><p>Keep the AI estimate or correct it before saving a record to your personal Journal.</p></article>
+        <article class="card"><h3>Private by default</h3><p>Location is optional and stored as a city-level label. Raw coordinates are stripped before a record leaves the device.</p></article>
+        <article class="card"><h3>Your species Dex</h3><p>See captured species, rarity, achievements, and the next page worth exploring.</p></article>
+      </div>
+
+      <h2>A field guide, not a social scoreboard</h2>
+      <p>OmniDex starts local-first: no account is required for the journal, saved catches remain available offline, and community rankings stay hidden until a real service can protect the data behind them. AI identification needs an internet connection; your records do not.</p>
+      <div class="privacy"><strong>Privacy promise:</strong> OmniDex never publishes raw latitude or longitude. Shared catch cards contain only the fields you explicitly choose to show, plus a city-level or hidden location.</div>
+
+      <footer>
+        <a href="./support.html">Support &amp; FAQ</a> ·
+        <a href="./">Privacy Policy</a> ·
+        <a href="./terms.html">Terms of Use</a>
+        <br />© 2026 OmniDex
+      </footer>
+    </main>
+  </body>
+</html>
